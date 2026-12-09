@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08 05:54:32 UTC",
+    "generated_at": "2026-12-09 03:02:05 UTC",
     "days_limit": 120,
-    "total_count": 452
+    "total_count": 448
   },
   "supernovae": [
     {
@@ -8964,86 +8964,6 @@
       "source_group": "ATLAS",
       "redshift": null,
       "reporters": "J. Tonry, L. Denneau, H. Weiland (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt (ANU)"
-    },
-    {
-      "objid": 217943,
-      "name": "2026yta",
-      "prefix": "AT",
-      "ra": 81.264862927026,
-      "dec": 5.7741196231045,
-      "type": "Supernova (Unclassified)",
-      "constellation": "Orion",
-      "host_galaxy": "N/A",
-      "host_galaxy_distance_ly": null,
-      "host_galaxy_separation_deg": null,
-      "discoverydate": "2026-08-11 14:26:47.616",
-      "discoverymag": 16.399,
-      "discmagfilter": "71",
-      "filter": "cyan",
-      "reporting_group": "ATLAS",
-      "source_group": "ATLAS",
-      "redshift": null,
-      "reporters": "J. Tonry, L. Denneau, H. Weiland (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt (ANU)"
-    },
-    {
-      "objid": 217812,
-      "name": "2026yow",
-      "prefix": "AT",
-      "ra": 10.0708774,
-      "dec": 7.3948656,
-      "type": "Supernova (Unclassified)",
-      "constellation": "Pisces",
-      "host_galaxy": "N/A",
-      "host_galaxy_distance_ly": null,
-      "host_galaxy_separation_deg": null,
-      "discoverydate": "2026-08-11 09:39:23.999",
-      "discoverymag": 17.7112,
-      "discmagfilter": "111",
-      "filter": "r",
-      "reporting_group": "ZTF",
-      "source_group": "ZTF",
-      "redshift": null,
-      "reporters": "Nabeel Rehemtulla (CIERA, NU), Wynn Jacobson-Galán (Caltech), Theophile du Laz (Caltech) on behalf of ZTF"
-    },
-    {
-      "objid": 217811,
-      "name": "2026yov",
-      "prefix": "AT",
-      "ra": 8.5995064,
-      "dec": 9.1715791,
-      "type": "Supernova (Unclassified)",
-      "constellation": "Pisces",
-      "host_galaxy": "N/A",
-      "host_galaxy_distance_ly": null,
-      "host_galaxy_separation_deg": null,
-      "discoverydate": "2026-08-11 09:19:11.003",
-      "discoverymag": 15.7269,
-      "discmagfilter": "111",
-      "filter": "r",
-      "reporting_group": "ZTF",
-      "source_group": "ZTF",
-      "redshift": null,
-      "reporters": "Nabeel Rehemtulla (CIERA, NU), Wynn Jacobson-Galán (Caltech), Theophile du Laz (Caltech) on behalf of ZTF"
-    },
-    {
-      "objid": 217807,
-      "name": "2026yor",
-      "prefix": "AT",
-      "ra": 12.354367,
-      "dec": -4.2589289,
-      "type": "Supernova (Unclassified)",
-      "constellation": "Cetus",
-      "host_galaxy": "N/A",
-      "host_galaxy_distance_ly": null,
-      "host_galaxy_separation_deg": null,
-      "discoverydate": "2026-08-11 09:02:43.995",
-      "discoverymag": 18.2764,
-      "discmagfilter": "111",
-      "filter": "r",
-      "reporting_group": "ZTF",
-      "source_group": "ZTF",
-      "redshift": null,
-      "reporters": "Nabeel Rehemtulla (CIERA, NU), Wynn Jacobson-Galán (Caltech), Theophile du Laz (Caltech) on behalf of ZTF"
     }
   ]
 }
