@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18 21:25:56 UTC",
+    "generated_at": "2026-12-19 20:42:45 UTC",
     "days_limit": 120,
-    "total_count": 456
+    "total_count": 452
   },
   "supernovae": [
     {
@@ -108,10 +108,10 @@
     {
       "objid": 228726,
       "name": "2026anon",
-      "prefix": "AT",
+      "prefix": "SN",
       "ra": 191.029786,
       "dec": 45.007771,
-      "type": "Supernova (Unclassified)",
+      "type": "SN II",
       "constellation": "Canes Venatici",
       "host_galaxy": "N/A",
       "host_galaxy_distance_ly": null,
@@ -122,7 +122,7 @@
       "filter": "L",
       "reporting_group": "GOTO",
       "source_group": "GOTO",
-      "redshift": null,
+      "redshift": 0.012,
       "reporters": "G. Ramsay, D. O'Neill, K. Ackley, M. Dyer, J. Lyman, K. Ulaczyk, D. Steeghs, D. Galloway, V. Dhillon, P. O'Brien, K. Noysena, R. Kotak, R. Breton, J. Casares, L. Nuttall, R. Starling, B. Gompertz, B. Godson, T. Killestein, A. Kumar, M. Pursiainen, on behalf of GOTO collaboration"
     },
     {
@@ -1128,10 +1128,10 @@
     {
       "objid": 227801,
       "name": "2026amiz",
-      "prefix": "AT",
+      "prefix": "SN",
       "ra": 353.586503529,
       "dec": -37.7641635294,
-      "type": "Supernova (Unclassified)",
+      "type": "SN Ia",
       "constellation": "Sculptor",
       "host_galaxy": "N/A",
       "host_galaxy_distance_ly": null,
@@ -1142,7 +1142,7 @@
       "filter": "cyan",
       "reporting_group": "ATLAS",
       "source_group": "ATLAS",
-      "redshift": null,
+      "redshift": 0.037086,
       "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt, A. Protheroe (ANU)"
     },
     {
@@ -9044,86 +9044,6 @@
       "source_group": "GOTO",
       "redshift": 0.052,
       "reporters": "D. O'Neill, K. Ackley, M. Dyer, J. Lyman, K. Ulaczyk, D. Steeghs, D. Galloway, V. Dhillon, P. O'Brien, G. Ramsay, K. Noysena, R. Kotak, R. Breton, J. Casares, L. Nuttall, R. Starling, B. Gompertz, B. Godson, T. Killestein, A. Kumar, M. Pursiainen, on behalf of GOTO collaboration"
-    },
-    {
-      "objid": 218468,
-      "name": "2026zkm",
-      "prefix": "AT",
-      "ra": 262.33145141602,
-      "dec": 41.713817596436,
-      "type": "Supernova (Unclassified)",
-      "constellation": "Hercules",
-      "host_galaxy": "N/A",
-      "host_galaxy_distance_ly": null,
-      "host_galaxy_separation_deg": null,
-      "discoverydate": "2026-08-21 20:10:53.760",
-      "discoverymag": 18.47,
-      "discmagfilter": "1",
-      "filter": "Clear",
-      "reporting_group": "LAST",
-      "source_group": "LAST",
-      "redshift": null,
-      "reporters": "E. O. Ofek (WIS), R. Konno (WIS), E. A. Zimmerman (WIS), A. Horowicz (WIS), S. Garrappa (WIS), S. Ben-Ami (WIS), D. Polishook (WIS), O. Yaron (WIS), P. Chen (WIS), A. Krassilchtchikov (WIS), Y. M. Shani (WIS), E. Segre (WIS), A. Gal-Yam (WIS), S. Spitzer (WIS), and K. Rybicki (WIS) on behalf of the LAST Collaboration"
-    },
-    {
-      "objid": 218449,
-      "name": "2026zjv",
-      "prefix": "AT",
-      "ra": 18.9466628571,
-      "dec": -22.0368628571,
-      "type": "Supernova (Unclassified)",
-      "constellation": "Cetus",
-      "host_galaxy": "N/A",
-      "host_galaxy_distance_ly": null,
-      "host_galaxy_separation_deg": null,
-      "discoverydate": "2026-08-21 12:14:16.224",
-      "discoverymag": 18.299,
-      "discmagfilter": "71",
-      "filter": "cyan",
-      "reporting_group": "ATLAS",
-      "source_group": "ATLAS",
-      "redshift": null,
-      "reporters": "J. Tonry, L. Denneau, H. Weiland (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt (ANU)"
-    },
-    {
-      "objid": 218452,
-      "name": "2026zjy",
-      "prefix": "AT",
-      "ra": 65.03125,
-      "dec": -42.450139,
-      "type": "Supernova (Unclassified)",
-      "constellation": "Caelum",
-      "host_galaxy": "N/A",
-      "host_galaxy_distance_ly": null,
-      "host_galaxy_separation_deg": null,
-      "discoverydate": "2026-08-21 08:40:45.696",
-      "discoverymag": 15.4,
-      "discmagfilter": "0",
-      "filter": "Other",
-      "reporting_group": "MASTER",
-      "source_group": "MASTER",
-      "redshift": null,
-      "reporters": "Ralif Arslanov, Alexander Ospanov, V.Lipunov, E.Gorbovskoy, A.Kuznetsov, K.Zhirkov, I.Panchenko, N.Tiurina, P.Balanutsa, V.Topolev, D.Vlasenko, G.Antipov, A.Sankovich, Yu.Tselik, Ya.Kechin, V.Senik, A.Chasovnikov, K.Labsina, I. Gorbunov (Lomonosov MSU), O.Gress, N.Budnev (ISU), M. Segura, F. Podesta, R.Podesta, E. Gonzalez (Observatorio Astronomico Felix Aguilar (OAFA), A. Tlatov, D. Dormidontov (Kislovodsk Solar Station of the Pulkovo Observatory), A.Sosnovskij (CrAO), A. Gabovich, V.Yurkov (Blagoveschensk Educational StateUniversity), D.Buckley (SAAO), R.Rebolo (The Instituto de Astrofisica de Canarias), L.Carrasco, J.R.Valdes, V.Chavushyan, V.M.Patino Alvarez, J.Martinez, A.R.Corella, L.H.Rodriguez (INAOE, Guillermo Haro Astrophysics Observatory)"
-    },
-    {
-      "objid": 218435,
-      "name": "2026zji",
-      "prefix": "SN",
-      "ra": 301.1436076,
-      "dec": 62.6440923,
-      "type": "SN Ia",
-      "constellation": "Draco",
-      "host_galaxy": "N/A",
-      "host_galaxy_distance_ly": null,
-      "host_galaxy_separation_deg": null,
-      "discoverydate": "2026-08-21 00:29:33.792",
-      "discoverymag": 17.235,
-      "discmagfilter": "73",
-      "filter": "wide",
-      "reporting_group": "ATLAS",
-      "source_group": "ATLAS",
-      "redshift": 0.021,
-      "reporters": "J. Tonry, L. Denneau, H. Weiland (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt (ANU)"
     }
   ]
 }
