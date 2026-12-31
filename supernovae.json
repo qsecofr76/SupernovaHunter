@@ -1,17 +1,37 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30 23:53:42 UTC",
+    "generated_at": "2026-12-31 22:57:44 UTC",
     "days_limit": 120,
-    "total_count": 452
+    "total_count": 453
   },
   "supernovae": [
     {
+      "objid": 234700,
+      "name": "2026atin",
+      "prefix": "AT",
+      "ra": 359.025124,
+      "dec": -60.671778,
+      "type": "Supernova (Unclassified)",
+      "constellation": "Tucana",
+      "host_galaxy": "N/A",
+      "host_galaxy_distance_ly": null,
+      "host_galaxy_separation_deg": null,
+      "discoverydate": "2026-12-30 00:53:46.176",
+      "discoverymag": 17.125,
+      "discmagfilter": "71",
+      "filter": "cyan",
+      "reporting_group": "ATLAS",
+      "source_group": "ATLAS",
+      "redshift": null,
+      "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt, A. Protheroe (ANU)"
+    },
+    {
       "objid": 234121,
       "name": "2026asyb",
-      "prefix": "AT",
+      "prefix": "SN",
       "ra": 147.528062941,
       "dec": 12.7423005882,
-      "type": "Supernova (Unclassified)",
+      "type": "SN Ia",
       "constellation": "Leo",
       "host_galaxy": "NGC 3019",
       "host_galaxy_distance_ly": 413749932,
@@ -22,7 +42,7 @@
       "filter": "L",
       "reporting_group": "GOTO",
       "source_group": "GOTO",
-      "redshift": null,
+      "redshift": 0.02962,
       "reporters": "D. O'Neill, K. Ackley, M. Dyer, J. Lyman, K. Ulaczyk, D. Steeghs, D. Galloway, V. Dhillon, P. O'Brien, G. Ramsay, K. Noysena, R. Kotak, R. Breton, J. Casares, L. Nuttall, R. Starling, B. Gompertz, B. Godson, T. Killestein, A. Kumar, M. Pursiainen, on behalf of GOTO collaboration"
     },
     {
@@ -148,10 +168,10 @@
     {
       "objid": 231769,
       "name": "2026aqyt",
-      "prefix": "AT",
+      "prefix": "SN",
       "ra": 75.899934085216,
       "dec": -27.163619790634,
-      "type": "Supernova (Unclassified)",
+      "type": "SN Iax[02cx-like]",
       "constellation": "Caelum",
       "host_galaxy": "N/A",
       "host_galaxy_distance_ly": null,
@@ -162,7 +182,7 @@
       "filter": "orange",
       "reporting_group": "ATLAS",
       "source_group": "ATLAS",
-      "redshift": null,
+      "redshift": 0.04,
       "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt, A. Protheroe (ANU)"
     },
     {
@@ -1348,10 +1368,10 @@
     {
       "objid": 228621,
       "name": "2026anlr",
-      "prefix": "AT",
+      "prefix": "SN",
       "ra": 198.6469597,
       "dec": -3.6457817,
-      "type": "Supernova (Unclassified)",
+      "type": "SN Ia",
       "constellation": "Virgo",
       "host_galaxy": "N/A",
       "host_galaxy_distance_ly": null,
@@ -1362,7 +1382,7 @@
       "filter": "r",
       "reporting_group": "ZTF",
       "source_group": "ZTF",
-      "redshift": null,
+      "redshift": 0.041665,
       "reporters": "Jesper Sollerman (SU), Christoffer Fremling (Caltech), Daniel Perley (LJMU), Theophile du Laz (Caltech) on behalf of ZTF"
     },
     {
@@ -2729,8 +2749,8 @@
       "objid": 226759,
       "name": "2026akvi",
       "prefix": "AT",
-      "ra": 271.706125,
-      "dec": -70.424389,
+      "ra": 271.706417,
+      "dec": -70.424417,
       "type": "Supernova (Unclassified)",
       "constellation": "Apus",
       "host_galaxy": "N/A",
@@ -3728,10 +3748,10 @@
     {
       "objid": 225368,
       "name": "2026aiuu",
-      "prefix": "AT",
+      "prefix": "SN",
       "ra": 198.31775,
       "dec": 9.508553,
-      "type": "Supernova (Unclassified)",
+      "type": "SN II",
       "constellation": "Virgo",
       "host_galaxy": "N/A",
       "host_galaxy_distance_ly": null,
@@ -3742,7 +3762,7 @@
       "filter": "r",
       "reporting_group": "ALeRCE",
       "source_group": "ZTF",
-      "redshift": null,
+      "redshift": 0.02351,
       "reporters": "F. Forster, F.E. Bauer, G. Pignata, A. Munoz-Arancibia, S. Jurado, A. Mourao, A. Alvarez, F. Andrades, A. Bayo, G. Cabrera-Vives, M. Catelan, P.A. Estevez, S. Eyheramendy, B. Galindo, L. Hernandez-Garcia, H. Larranaga, K. Medina, D. Moreno-Cartagena, E. Munoz, I. Reyes, P. Sanchez-Saez, D. Rodriguez-Mancini, on behalf of the ALeRCE broker"
     },
     {
