@@ -1,17 +1,57 @@
 {
   "metadata": {
-    "generated_at": "2026-12-31 22:57:44 UTC",
+    "generated_at": "2027-01-01 23:00:07 UTC",
     "days_limit": 120,
-    "total_count": 453
+    "total_count": 455
   },
   "supernovae": [
     {
+      "objid": 235072,
+      "name": "2026atwa",
+      "prefix": "AT",
+      "ra": 238.810833,
+      "dec": 10.522944,
+      "type": "Supernova (Unclassified)",
+      "constellation": "Serpens",
+      "host_galaxy": "N/A",
+      "host_galaxy_distance_ly": null,
+      "host_galaxy_separation_deg": null,
+      "discoverydate": "2026-12-30 23:39:22.752",
+      "discoverymag": 17.85,
+      "discmagfilter": "1",
+      "filter": "Clear",
+      "reporting_group": "XOSS",
+      "source_group": "XOSS",
+      "redshift": null,
+      "reporters": "Jianlin Xu, Mi Zhang, Ziyang Mai, Guoyou Sun, Hualin Li, Yaozhang Ou, Leiming Tang, Yanxi Li, Ezhar Elijan, Jingyuan Zhao, Wenjie Zhou, Jiangao Ruan, Xing Gao, on behalf of the PSP team"
+    },
+    {
+      "objid": 235069,
+      "name": "2026atvx",
+      "prefix": "AT",
+      "ra": 112.086505556,
+      "dec": 89.2456177778,
+      "type": "Supernova (Unclassified)",
+      "constellation": "Ursa Minor",
+      "host_galaxy": "N/A",
+      "host_galaxy_distance_ly": null,
+      "host_galaxy_separation_deg": null,
+      "discoverydate": "2026-12-30 09:12:23.040",
+      "discoverymag": 18.35,
+      "discmagfilter": "72",
+      "filter": "orange",
+      "reporting_group": "ATLAS",
+      "source_group": "ATLAS",
+      "redshift": null,
+      "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt, A. Protheroe (ANU)"
+    },
+    {
       "objid": 234700,
       "name": "2026atin",
-      "prefix": "AT",
+      "prefix": "SN",
       "ra": 359.025124,
       "dec": -60.671778,
-      "type": "Supernova (Unclassified)",
+      "type": "SN II",
       "constellation": "Tucana",
       "host_galaxy": "N/A",
       "host_galaxy_distance_ly": null,
@@ -22,27 +62,27 @@
       "filter": "cyan",
       "reporting_group": "ATLAS",
       "source_group": "ATLAS",
-      "redshift": null,
+      "redshift": 0.016,
       "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt, A. Protheroe (ANU)"
     },
     {
       "objid": 234121,
       "name": "2026asyb",
       "prefix": "SN",
-      "ra": 147.528062941,
-      "dec": 12.7423005882,
+      "ra": 147.5280097,
+      "dec": 12.7422942,
       "type": "SN Ia",
       "constellation": "Leo",
       "host_galaxy": "NGC 3019",
       "host_galaxy_distance_ly": 413749932,
-      "host_galaxy_separation_deg": 0.004282859353902173,
+      "host_galaxy_separation_deg": 0.004319721780468333,
       "discoverydate": "2026-12-29 16:22:48.864",
       "discoverymag": 17.41,
       "discmagfilter": "120",
       "filter": "L",
       "reporting_group": "GOTO",
       "source_group": "GOTO",
-      "redshift": 0.02962,
+      "redshift": 0.0296,
       "reporters": "D. O'Neill, K. Ackley, M. Dyer, J. Lyman, K. Ulaczyk, D. Steeghs, D. Galloway, V. Dhillon, P. O'Brien, G. Ramsay, K. Noysena, R. Kotak, R. Breton, J. Casares, L. Nuttall, R. Starling, B. Gompertz, B. Godson, T. Killestein, A. Kumar, M. Pursiainen, on behalf of GOTO collaboration"
     },
     {
@@ -131,7 +171,7 @@
       "prefix": "AT",
       "ra": 75.482806,
       "dec": 13.8325653,
-      "type": "Supernova (Unclassified)",
+      "type": "CV",
       "constellation": "Orion",
       "host_galaxy": "N/A",
       "host_galaxy_distance_ly": null,
@@ -960,7 +1000,7 @@
       "discoverymag": 18.481,
       "discmagfilter": "111",
       "filter": "r",
-      "reporting_group": "None",
+      "reporting_group": "Independent",
       "source_group": "ZTF",
       "redshift": null,
       "reporters": "Bennett Li, Zhihai Wang"
@@ -1128,10 +1168,10 @@
     {
       "objid": 228428,
       "name": "2026anfu",
-      "prefix": "AT",
+      "prefix": "SN",
       "ra": 41.6369772727,
       "dec": -34.03645,
-      "type": "Supernova (Unclassified)",
+      "type": "SN Ia",
       "constellation": "Fornax",
       "host_galaxy": "N/A",
       "host_galaxy_distance_ly": null,
@@ -1142,7 +1182,7 @@
       "filter": "orange",
       "reporting_group": "ATLAS",
       "source_group": "ATLAS",
-      "redshift": null,
+      "redshift": 0.036,
       "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt, A. Protheroe (ANU)"
     },
     {
@@ -1562,7 +1602,7 @@
       "filter": "cyan",
       "reporting_group": "ATLAS",
       "source_group": "ATLAS",
-      "redshift": null,
+      "redshift": 0.039,
       "reporters": "J. Tonry, L. Denneau, H. Weiland, E. Gafton (IfA, University of Hawaii), N. Erasmus, W. Koorts (South African Astronomical Observatory), A. Jordan, V. Suc (UAI, Obstech), M. R. Alarcón, J. Licandro, P. Nichita (IAC), S. J. Smartt, K. W. Smith (Oxford/QUB), D. R. Young, M. Nicholl, J. Weston, X. Sheng, C. R. Angus, D. Magill, A. J. Smith, L. Shingles, K. Halder (QUB), A. Aamer (Arizona), P. Ramsden (Birmingham/QUB), S. Srivastav, J. H. Gillanders, H. Stevance, A. J. Cooper, F. Stoppa, J. Tweddle, L. Eastman, C. Liu (Oxford), L. Rhodes (TSI/McGill), T. Moore, A. Rest (STScI), T.-W. Chen (NCU), C. Deasy-Millar (TCD), C. Stubbs (Harvard), J. S. Sommer (LMU), B. P. Schmidt, A. Protheroe (ANU)"
     },
     {
@@ -6200,7 +6240,7 @@
       "discoverymag": 17.09,
       "discmagfilter": "185",
       "filter": "F184",
-      "reporting_group": "None",
+      "reporting_group": "Independent",
       "source_group": "Roman",
       "redshift": null,
       "reporters": "Chulmin Pyo (AI3 Discovery)"
@@ -6320,7 +6360,7 @@
       "discoverymag": 18.38,
       "discmagfilter": "111",
       "filter": "r",
-      "reporting_group": "None",
+      "reporting_group": "Independent",
       "source_group": "ZTF",
       "redshift": null,
       "reporters": "Alex Keur"
@@ -6800,7 +6840,7 @@
       "discoverymag": 18.24,
       "discmagfilter": "112",
       "filter": "i",
-      "reporting_group": "None",
+      "reporting_group": "Independent",
       "source_group": "ZTF",
       "redshift": null,
       "reporters": "Alex Keur"
@@ -6980,7 +7020,7 @@
       "discoverymag": 17.27,
       "discmagfilter": "112",
       "filter": "i",
-      "reporting_group": "None",
+      "reporting_group": "Independent",
       "source_group": "ZTF",
       "redshift": null,
       "reporters": "Alex Keur"
@@ -7500,7 +7540,7 @@
       "discoverymag": 18.18,
       "discmagfilter": "111",
       "filter": "r",
-      "reporting_group": "None",
+      "reporting_group": "Independent",
       "source_group": "ZTF",
       "redshift": null,
       "reporters": "Alex Keur"
@@ -7860,7 +7900,7 @@
       "discoverymag": 17.47,
       "discmagfilter": "110",
       "filter": "g",
-      "reporting_group": "None",
+      "reporting_group": "Independent",
       "source_group": "ZTF",
       "redshift": null,
       "reporters": "Alex Keur"
@@ -8360,7 +8400,7 @@
       "discoverymag": 17.83,
       "discmagfilter": "112",
       "filter": "i",
-      "reporting_group": "None",
+      "reporting_group": "Independent",
       "source_group": "ZTF",
       "redshift": null,
       "reporters": "Alex Keur"
@@ -8980,7 +9020,7 @@
       "discoverymag": 16.65,
       "discmagfilter": "111",
       "filter": "r",
-      "reporting_group": "None",
+      "reporting_group": "Independent",
       "source_group": "ZTF",
       "redshift": null,
       "reporters": "Alex Keur"
